@@ -1,0 +1,84 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00000000000000000000001 /* NutriTrackApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000001 /* NutriTrackApp.swift */; };
+		A00000000000000000000002 /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000002 /* Config.swift */; };
+		A00000000000000000000003 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000003 /* Models.swift */; };
+		A00000000000000000000004 /* FoodDatabaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000004 /* FoodDatabaseService.swift */; };
+		A00000000000000000000005 /* GeminiService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000005 /* GeminiService.swift */; };
+		A00000000000000000000006 /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000006 /* AppViewModel.swift */; };
+		A00000000000000000000007 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000007 /* Components.swift */; };
+		A00000000000000000000008 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000008 /* RootTabView.swift */; };
+		A00000000000000000000009 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000009 /* DashboardView.swift */; };
+		A0000000000000000000000A /* ScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000A /* ScannerView.swift */; };
+		A0000000000000000000000B /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000B /* SearchView.swift */; };
+		A0000000000000000000000C /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000C /* SettingsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B00000000000000000000001 /* NutriTrackApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NutriTrackApp.swift; sourceTree = "<group>"; };
+		B00000000000000000000002 /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
+		B00000000000000000000003 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		B00000000000000000000004 /* FoodDatabaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodDatabaseService.swift; sourceTree = "<group>"; };
+		B00000000000000000000005 /* GeminiService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeminiService.swift; sourceTree = "<group>"; };
+		B00000000000000000000006 /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		B00000000000000000000007 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		B00000000000000000000008 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		B00000000000000000000009 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		B0000000000000000000000A /* ScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerView.swift; sourceTree = "<group>"; };
+		B0000000000000000000000B /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
+		B0000000000000000000000C /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B0000000000000000000000D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B0000000000000000000000E /* NutriTrack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NutriTrack.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C00000000000000000000001 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D00000000000000000000001 = {isa = PBXGroup; children = (D00000000000000000000002, D00000000000000000000003, D00000000000000000000004, D00000000000000000000005, D00000000000000000000006, B0000000000000000000000D, D00000000000000000000007,); sourceTree = "<group>"; };
+		D00000000000000000000002 /* Models */ = {isa = PBXGroup; children = (B00000000000000000000003,); path = Models; sourceTree = "<group>"; };
+		D00000000000000000000003 /* Services */ = {isa = PBXGroup; children = (B00000000000000000000004, B00000000000000000000005,); path = Services; sourceTree = "<group>"; };
+		D00000000000000000000004 /* ViewModels */ = {isa = PBXGroup; children = (B00000000000000000000006,); path = ViewModels; sourceTree = "<group>"; };
+		D00000000000000000000005 /* Views */ = {isa = PBXGroup; children = (B00000000000000000000007, B00000000000000000000008, B00000000000000000000009, B0000000000000000000000A, B0000000000000000000000B, B0000000000000000000000C,); path = Views; sourceTree = "<group>"; };
+		D00000000000000000000006 /* Products */ = {isa = PBXGroup; children = (B0000000000000000000000E,); name = Products; sourceTree = "<group>"; };
+		D00000000000000000000007 /* App */ = {isa = PBXGroup; children = (B00000000000000000000001, B00000000000000000000002,); name = App; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E00000000000000000000001 /* NutriTrack */ = {isa = PBXNativeTarget; buildConfigurationList = E00000000000000000000003; buildPhases = (E00000000000000000000004, C00000000000000000000001, E00000000000000000000005,); buildRules = (); dependencies = (); name = NutriTrack; productName = NutriTrack; productReference = B0000000000000000000000E; productType = "com.apple.product-type.application"; };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E00000000000000000000002 /* Project object */ = {isa = PBXProject; attributes = { LastUpgradeCheck = 1600; TargetAttributes = { E00000000000000000000001 = { CreatedOnToolsVersion = 16.0; }; }; }; buildConfigurationList = E00000000000000000000006; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base,); mainGroup = D00000000000000000000001; productRefGroup = D00000000000000000000006; projectDirPath = ""; projectRoot = ""; targets = (E00000000000000000000001,); };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E00000000000000000000005 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E00000000000000000000004 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000001, A00000000000000000000002, A00000000000000000000003, A00000000000000000000004, A00000000000000000000005, A00000000000000000000006, A00000000000000000000007, A00000000000000000000008, A00000000000000000000009, A0000000000000000000000A, A0000000000000000000000B, A0000000000000000000000C,); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F00000000000000000000001 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; INFOPLIST_FILE = Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 17.0; PRODUCT_BUNDLE_IDENTIFIER = com.example.NutriTrack; SWIFT_VERSION = 5.9; TARGETED_DEVICE_FAMILY = "1,2"; CODE_SIGN_STYLE = Automatic; }; name = Debug; };
+		F00000000000000000000002 /* Release */ = {isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; INFOPLIST_FILE = Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 17.0; PRODUCT_BUNDLE_IDENTIFIER = com.example.NutriTrack; SWIFT_VERSION = 5.9; TARGETED_DEVICE_FAMILY = "1,2"; CODE_SIGN_STYLE = Automatic; }; name = Release; };
+		F00000000000000000000003 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; INFOPLIST_FILE = Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 17.0; PRODUCT_BUNDLE_IDENTIFIER = com.example.NutriTrack; SWIFT_VERSION = 5.9; TARGETED_DEVICE_FAMILY = "1,2"; CODE_SIGN_STYLE = Automatic; }; name = Debug; };
+		F00000000000000000000004 /* Release */ = {isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; INFOPLIST_FILE = Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 17.0; PRODUCT_BUNDLE_IDENTIFIER = com.example.NutriTrack; SWIFT_VERSION = 5.9; TARGETED_DEVICE_FAMILY = "1,2"; CODE_SIGN_STYLE = Automatic; }; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E00000000000000000000003 /* Target config */ = {isa = XCConfigurationList; buildConfigurations = (F00000000000000000000003, F00000000000000000000004,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		E00000000000000000000006 /* Project config */ = {isa = XCConfigurationList; buildConfigurations = (F00000000000000000000001, F00000000000000000000002,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = E00000000000000000000002;
+}
