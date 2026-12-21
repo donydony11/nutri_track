@@ -22,11 +22,14 @@ jobs:
           xcodebuild -project NutriTrack.xcodeproj \
             -scheme NutriTrack \
             -sdk iphoneos \
-            -destination 'generic/platform=iOS' \
             -configuration Release \
             -archivePath build/NutriTrack.xcarchive \
             PRODUCT_NAME=NutriTrack \
             PRODUCT_BUNDLE_IDENTIFIER=com.denis.NutriTrack \
+            SUPPORTED_PLATFORMS="iphoneos" \
+            IPHONEOS_DEPLOYMENT_TARGET=17.0 \
+            SDKROOT=iphoneos \
+            TARGETED_DEVICE_FAMILY="1,2" \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
             archive
