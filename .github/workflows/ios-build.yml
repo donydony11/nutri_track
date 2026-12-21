@@ -7,11 +7,32 @@ jobs:
       - uses: actions/checkout@v4
       - name: Select Xcode
         run: sudo xcode-select -s /Applications/Xcode_16.2.app || true
+      - name: Inject Gemini API Key
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -n "$GEMINI_API_KEY" ]; then
+            sed -i '' "s/YOUR_GEMINI_API_KEY/${GEMINI_API_KEY}/g" $(find . -name "Config.swift" | head -n 1)
+            echo "Cheia Gemini a fost injectată."
+          else
+            echo "Atenție: GEMINI_API_KEY lipsește din Secrets, se va folosi modul mock."
+          fi
       - name: Build unsigned archive
-        run: xcodebuild -project NutriTrack.xcodeproj -scheme NutriTrack -sdk iphoneos -configuration Release -archivePath build/NutriTrack.xcarchive archive CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO
+        run: |
+          xcodebuild -project NutriTrack.xcodeproj \
+            -scheme NutriTrack \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -configuration Release \
+            -archivePath build/NutriTrack.xcarchive \
+            PRODUCT_NAME=NutriTrack \
+            PRODUCT_BUNDLE_IDENTIFIER=com.denis.NutriTrack \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            archive
       - name: Package app artifact
-        run: mkdir -p build/Payload && cp -R build/NutriTrack.xcarchive/Products/Applications/NutriTrack.app build/Payload/ && cd build && zip -r NutriTrack-unsigned.zip Payload
+        run: mkdir -p build/Payload && cp -R build/NutriTrack.xcarchive/Products/Applications/NutriTrack.app build/Payload/ && cd build && zip -r NutriTrack-unsigned.ipa Payload
       - uses: actions/upload-artifact@v4
         with:
           name: NutriTrack-build
-          path: build/NutriTrack-unsigned.zip
+          path: build/NutriTrack-unsigned.ipa
